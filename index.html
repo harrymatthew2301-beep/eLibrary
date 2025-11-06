@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LGU eLibrary Portal</title>
+  <link href="/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <header>
+    <img src=solano1.png alt="LGU Logo">
+    <nav class="navbar"></nav>
+      <script type="module">
+        import nav from "./navlinks.js";
+        console.log(nav);
+
+        const navbar = document.querySelector('.navbar');
+
+        navbar.innerHTML = nav.map(n => `
+        <a href="#">${n.title}</a>
+        `)
+        .join('');
+
+      </script>    
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to the LGU eLibrary</h1>
+    <p>Access local publications, archives, and learning materials anytime.</p>
+    <div class="search-bar">
+      <input type="text" placeholder="Search books or documents...">
+      <button>Search</button>
+    </div>
+  </section>
+
+  <main>
+    <div class="gallery"></div>
+  </main>
+  <script type="module">
+    import images from "./images.js";
+    console.log(images);
+
+    const gallery = document.querySelector('.gallery'); 
+
+    gallery.innerHTML = images.map(image => `
+    <a href="https://pogi.com" class="book-card">
+      <img src="${image.img}" alt="${image.name}"/>
+      <div class="book-info">
+        <h3>Local History of the Municipality of Solano</h3>
+        <p>Author:${image.author}</p>
+      </div>
+    </a>  
+    `)
+
+  </script>
+
+  <footer>
+    <p>© 2025 LGU eLibrary | Managed by the Local Government of Solano</p>
+    <h6>Developed by Harry</h6>
+  </footer>
+
+  <div></div>
+  <div></div>
+  <div></div>
+
+</body>
+</html>

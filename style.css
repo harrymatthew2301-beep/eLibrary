@@ -1,0 +1,168 @@
+
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f4f6f8;
+      color: #333;
+    }
+
+    header {
+      background-color: #006bce;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header img {
+      height: 50px;
+    }
+
+    nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    color: white;
+  }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+      text-shadow: 2px 2px 15px rgba(212, 209, 23, 0.8);
+    }
+    .hero {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),url("love,solano.png");
+      background-size: cover;   
+      background-position: center;  
+      background-repeat: no-repeat;
+      padding: 80px 30px;
+      text-align: center;
+      color: white;         
+    }
+
+
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      -webkit-text-stroke: 2px rgba(12, 120, 243, 0.8);
+    }
+
+    .hero p {
+      color: rgb(255, 255, 255);
+      text-shadow: #ffffff;
+      -webkit-text-stroke: 0.1px rgb(217, 241, 255);
+      font-size:larger;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+
+
+    .search-bar {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .search-bar input {
+      width: 50%;
+      padding: 10px;
+      border: none;
+      border-radius: 5px 0 0 5px;
+    }
+
+    .search-bar button {
+      padding: 10px 20px;
+      border: none;
+      background: #ffce00;
+      color: #004aad;
+      font-weight: bold;
+      border-radius: 0 5px 5px 0;
+      cursor: pointer;
+    }
+
+    .search-bar hover {
+     transition-property: background-color;
+     transition-duration: 2s;
+    }
+
+
+
+main {
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.gallery {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  width: 100%;
+  max-width: 1100px;
+  justify-content: center;
+  margin: 0 auto; 
+  padding: 20px;
+}
+
+
+.book-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s, box-shadow 0.2s;
+  width: 300px;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+  text-decoration: underline;
+  box-shadow: 2px 2px 15px rgba(12, 120, 243, 0.8);
+}
+
+
+.book-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+
+.book-info {
+  padding: 15px;
+}
+
+.book-info h3 {
+  margin-bottom: 8px;
+  color: #004aad;
+  font-size: 1rem;
+}
+
+.book-info p {
+  color: #555;
+  font-size: 0.9rem;
+}
+footer {
+  background: #004aad;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+}
